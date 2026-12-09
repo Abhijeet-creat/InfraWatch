@@ -1,0 +1,39 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+
+# Logs
+*.log
+logs/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Local backups and archives
+*-backup*
+*.zip
+docker-compose.yml.*
+
+# Timestamped and pre-change backups
+*.pre-*
+
+# Local-only utility and test scripts
+backend/test_db.py
+backend/generate_auth_secrets.py
